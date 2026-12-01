@@ -28,3 +28,5 @@ duckduckgo-search
 langchain_experimental
 ddgs
 langgraph
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
